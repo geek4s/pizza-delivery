@@ -1,0 +1,6 @@
+{
+  "name": "Pizza Delivery System",
+  "description": "An interactive pizza delivery platform featuring menu exploration, a custom pizza builder, shopping cart management, and a mock order tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
